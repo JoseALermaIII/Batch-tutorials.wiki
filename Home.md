@@ -12,6 +12,8 @@ Command Prompt is overpowered to, like, _power level 9000!_
 
 Seriously, Command Prompt and batch files have access to deep parts of Windows and batch files can be run with a double-click. Batch files can even be disguised to look like shortcuts to real applications ("programs" in my day).
 
+Did you know Gmail will not send an e-mail with .bat files attached? Even if they are in a .zip archive?
+
 >**Always read and understand any batch files you copy from the Internet**  
 >**Never copy and paste batch files without reviewing them!**
 
