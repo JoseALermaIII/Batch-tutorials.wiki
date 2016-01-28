@@ -37,3 +37,7 @@ That is it! Getting started is that easy.
 With Microsoft's Windows 10 push, official information on older Windows versions is becoming harder to find.  
 It is unknown for how long this link will remain valid.  
 <http://windows.microsoft.com/en-us/windows-vista/open-a-command-prompt-window>
+
+Eric Phelps is who I want to be when I grow up. He explains more about batch files and has plenty of examples.  
+Good on ya' Mr. Phelps!  
+<http://ericphelps.com/>
